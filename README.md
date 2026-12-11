@@ -1,4 +1,4 @@
-# MountAlpha Bitcoin Trading Bot for Binance
+# Binance Futures Trading Bot for Bitcoin and Ethereum (Windows) — MountAlpha
 
 **MountAlpha Binance Edition (MountAlpha Flow)** is an English-language Windows desktop trading bot for Binance USDT perpetual futures, including Bitcoin (BTC) and Ethereum (ETH). It includes a simulated account, live-account controls, a positions and activity dashboard, and encrypted support messaging.
 
@@ -33,6 +33,13 @@ Both markets are selectable in the client. Simulation and live trading have sepa
 **Does the installer include customer data?** Installers are distributed without customer account credentials or ledgers. Never share your API secret or paste it into GitHub Issues or support messages.
 
 **Is simulated performance a promise of live performance?** No. Leveraged trading can result in substantial losses. Simulation and historical results do not predict future results. Verify that the software and the exchange product are permitted where you live. MountAlpha is not an official Binance product.
+
+## Other exchange editions
+
+- [OKX Chinese edition](https://hkv-ink.github.io/bitcoin-trading-bot-okx/): Windows client for OKX USDT perpetual futures.
+- [EasiCoin Chinese edition (分析大师)](https://hkv-ink.github.io/bitcoin-trading-bot-okx/easicoin/): Windows client for EasiCoin USDT perpetual futures.
+
+Account settings and device authorization are separate for each edition. Check local eligibility and product availability before use.
 
 ## Support
 
