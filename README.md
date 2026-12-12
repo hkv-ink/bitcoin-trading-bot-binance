@@ -2,6 +2,10 @@
 
 **MountAlpha Binance Edition (MountAlpha Flow)** is an English-language Windows desktop trading bot for Binance USDT perpetual futures, including Bitcoin (BTC) and Ethereum (ETH). It includes a simulated account, live-account controls, a positions and activity dashboard, and encrypted support messaging.
 
+## [Bitcoin and Ethereum trading strategy backtest](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/bitcoin-ethereum-strategy-backtest/)
+
+3× historical simulation, 2020–2026. Maximum drawdowns reached 45.46% for BTC and 51.45% for ETH. See returns, costs and limitations before trying paper trading.
+
 ## Download for Windows
 
 [English download and installation guide](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/)
