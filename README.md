@@ -20,7 +20,7 @@ Historical simulation only. Trading fees included. Funding, extra slippage, mark
 
 **Does this trading bot support SOL, XRP or other altcoins?** This edition lists BTC and ETH only. [20-coin support and backtest guide](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/crypto-trading-bot-coin-support/)
 
-[Strategy returns and drawdown calculator](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/crypto-strategy-returns-drawdown/) · [Windows paper trading guide](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/windows-crypto-paper-trading/)
+[Strategy returns and drawdowns explained](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/crypto-strategy-returns-drawdown/) · [Windows paper trading guide](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/windows-crypto-paper-trading/)
 
 ## Download for Windows
 
