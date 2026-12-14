@@ -4,7 +4,14 @@
 
 ## [Bitcoin and Ethereum trading strategy backtest](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/bitcoin-ethereum-strategy-backtest/)
 
-3× historical simulation, 2020–2026. Maximum drawdowns reached 45.46% for BTC and 51.45% for ETH. See returns, costs and limitations before trying paper trading.
+3× leverage · 9 Oct 2020 – 31 Aug 2026 (UTC)
+
+| Asset | Compound annual return | Maximum drawdown |
+| :--- | ---: | ---: |
+| BTC | 80.96% | 45.46% |
+| ETH | 110.45% | 51.45% |
+
+Historical simulation only. Trading fees included. Funding, extra slippage, market impact and liquidation excluded. Actual results may differ.
 
 ## Download for Windows
 
