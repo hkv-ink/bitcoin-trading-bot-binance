@@ -20,6 +20,10 @@ Historical simulation only. Trading fees included. Funding, extra slippage, mark
 
 **Does this trading bot support SOL, XRP or other altcoins?** This edition lists BTC and ETH only. [20-coin support and backtest guide](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/crypto-trading-bot-coin-support/)
 
+**[Before you start: how the strategy works and when it can lose money](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/trend-following-strategy/)**
+
+The strategy follows upward and downward trends. It uses stops to limit adverse moves and trails exits as a trend develops. Repeated reversals can trigger consecutive losses. BTC and ETH won 44.42% and 43.08% of closed trades in this backtest, with losing streaks of up to 9 and 7 trades respectively. Drawdown measures a fall from a peak. Your return depends on when you start.
+
 [Strategy returns and drawdowns explained](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/crypto-strategy-returns-drawdown/) · [Windows paper trading guide](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/windows-crypto-paper-trading/)
 
 ## Download for Windows
