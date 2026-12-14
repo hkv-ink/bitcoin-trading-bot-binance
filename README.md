@@ -2,14 +2,19 @@
 
 **MountAlpha Binance Edition (MountAlpha Flow)** is an English-language Windows desktop trading bot for Binance USDT perpetual futures, including Bitcoin (BTC) and Ethereum (ETH). It includes a simulated account, live-account controls, a positions and activity dashboard, and encrypted support messaging.
 
-## [Bitcoin and Ethereum trading strategy backtest](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/bitcoin-ethereum-strategy-backtest/)
+## [Bitcoin, Ethereum, BNB and DOGE strategy backtest](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/bitcoin-ethereum-strategy-backtest/)
 
-3× leverage · 9 Oct 2020 – 31 Aug 2026 (UTC)
+Nearly six years · 3× leverage · 9 Oct 2020 – 31 Aug 2026 (UTC)
 
-| Asset | Compound annual return | Maximum drawdown |
-| :--- | ---: | ---: |
-| BTC | 80.96% | 45.46% |
-| ETH | 110.45% | 51.45% |
+| Asset | Total return | Compound annual return | Max drawdown |
+| :--- | ---: | ---: | ---: |
+| BTC | +3,199.05% | 80.96% | 45.46% |
+| ETH | +7,932.90% | 110.45% | 51.45% |
+| BNB | +3,747.91% | 85.75% | 47.78% |
+| DOGE | +9,743.23% | 117.83% | 50.31% |
+| Portfolio | +6,155.77% | 101.71% | 30.71% |
+
+Each account started with 1,000 USDT. The combined balance grew from 4,000 to 250,230.81 USDT with separate margin and no rebalancing. The four-asset benchmark covers strategy research. This client supports BTC and ETH.
 
 Historical simulation only. Trading fees included. Funding, extra slippage, market impact and liquidation excluded. Actual results may differ.
 
