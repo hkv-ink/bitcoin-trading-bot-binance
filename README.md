@@ -18,6 +18,8 @@ Each account started with 1,000 USDT. The combined balance grew from 4,000 to 25
 
 Historical simulation only. Trading fees included. Funding, extra slippage, market impact and liquidation excluded. Actual results may differ.
 
+**Does this trading bot support SOL, XRP or other altcoins?** This edition lists BTC and ETH only. [20-coin support and backtest guide](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/crypto-trading-bot-coin-support/)
+
 ## Download for Windows
 
 [English download and installation guide](https://hkv-ink.github.io/bitcoin-trading-bot-okx/en/)
